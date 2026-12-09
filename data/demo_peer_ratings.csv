@@ -1,0 +1,13 @@
+﻿reviewer,reviewee,participation,collaboration,review,timeliness
+sv01,sv02,4,4,5,4
+sv01,sv03,5,5,3,5
+sv01,sv04,3,3,4,3
+sv02,sv01,3,4,4,3
+sv02,sv03,5,3,3,5
+sv02,sv04,3,4,4,3
+sv03,sv01,3,5,4,3
+sv03,sv02,4,3,5,4
+sv03,sv04,3,5,4,3
+sv04,sv01,3,3,4,3
+sv04,sv02,4,4,5,4
+sv04,sv03,5,5,3,5
