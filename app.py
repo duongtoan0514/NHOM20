@@ -331,7 +331,8 @@ coedit_tab, review_tab, timeline_tab, peer_tab = st.tabs(
 with coedit_tab:
     st.plotly_chart(
         plot_network(coedit),
-        use_container_width=True
+        use_container_width=True,
+        key="coedit_network_chart"
     )
 
     st.caption(
@@ -357,7 +358,8 @@ with review_tab:
 
     st.plotly_chart(
         plot_network(review, directed=True),
-        use_container_width=True
+        use_container_width=True,
+         key="review_network_chart"
     )
 
     st.caption(
