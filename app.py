@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import os
 import pandas as pd
@@ -359,7 +358,7 @@ with review_tab:
     st.plotly_chart(
         plot_network(review, directed=True),
         use_container_width=True,
-         key="review_network_chart"
+        key="review_network_chart"
     )
 
     st.caption(
@@ -424,6 +423,18 @@ with timeline_tab:
 
 
 with peer_tab:
+    if mode != "Dữ liệu GIẢ LẬP":
+        uploaded_peer = st.file_uploader(
+            "Tải lên tệp phiếu đánh giá đồng đẳng (.csv)",
+            type=["csv"],
+            key="peer_csv_uploader"
+        )
+        if uploaded_peer is not None:
+            try:
+                raw_peer = pd.read_csv(uploaded_peer)
+            except Exception as exc:
+                st.error(f"Không đọc được tệp CSV: {exc}")
+
     if raw_peer is None:
         st.info(
             "Chưa có phiếu đánh giá đồng đẳng. "
